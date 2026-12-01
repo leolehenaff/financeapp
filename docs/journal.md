@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 1er décembre 2026 : DCA Bitstack de décembre constaté
+
+Capture fournie par Léo. DCA « récurrent intelligent » passé le 01/12 à 07:20 : 0,00520001 BTC pour 296,20 € (290,45 € plus 5,75 € de frais, soit 2 %), BTC à 55 855,66 €, saisi en achat et en apport. Le BTC a perdu 21 % depuis le DCA du 01/11 (70 355,57 €) et le mode intelligent a acheté 46 € au-dessus des 250 € prévus. Solde Bitstack 0,00520001 BTC. Novembre côté Bitstack est complet en base (DCA du 01/11, transfert du 03/11 vers le cold wallet) : plus besoin de l'export. Reste pour clore novembre : Trade Republic après le 11/11, relevé du PEA Bourso.
+
 ## 1er décembre 2026 : Nexo saisi pour novembre
 
 Export Nexo fourni par Léo (`docs/releves/2026-11/nexo.csv`, du 01/11 au 30/11). Intérêts : 274,22 NEXO en 60 versements journaliers (deux par jour, sur l'EURX et sur le token), en une ligne d'achat à 0 € datée du 30/11, soit environ 153 € au cours du jour (0,556 €). Les intérêts du 31/10, annoncés avec novembre, ne figurent pas dans cet export : environ 10 NEXO manquants, sans effet sur le pilotage. Carte : 85,76 € (PlayStation via PayPal 83,67 €, frais de change week-end 2,5 % soit 2,09 €) financés par la vente de 152,60 NEXO le 22/11, apport de −85,76 €. Aucun dépôt, conforme à la règle « plus un euro vers Nexo ». Position après saisie : 31 846,89 EURX et 7 908,10 NEXO, soit 36,2 k€. Part du token : 12,1 % du compte (4,4 k€), sous le seuil de 12,5 % donc aucune vente ; le plancher Platinum de 10 % serait atteint après une nouvelle baisse du token d'environ 20 %. Reste pour clore novembre : Bitstack, Trade Republic après le 11/11, relevé du PEA Bourso.
