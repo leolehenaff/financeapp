@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 1er décembre 2026 : transfert du PEA terminé, espèces arrivées chez Bourso
+
+Léo confirme ce matin l'arrivée des espèces du PEA chez Bourso, dernière étape du transfert depuis Banque Populaire (mandat du 23/10, titres arrivés le 26/11). Montant attendu : 412,33 €, à confirmer sur l'app. Le matin même, un ordre de vente avait été refusé (« le statut du compte ne permet pas de transactions ») : Bourso bloque les ordres tant que le transfert n'est pas soldé. L'action #19 est close. Débloquées : #3 (ventes FDJ, Accor, Veolia, Engie, verdict du jour : vendre les quatre, cours au haut de la fourchette sur 12 mois sauf Accor, neutre), #18 (espèces), #21 et #25 (versements de novembre et décembre, 3 200 € sur deux jours), #20 (5 300 € d'EURX Nexo vers le S&P 500), et le délai de 3 mois de la #24 (frais de transfert) court à partir d'aujourd'hui.
+
 ## 1er décembre 2026 : DCA Bitstack de décembre constaté
 
 Capture fournie par Léo. DCA « récurrent intelligent » passé le 01/12 à 07:20 : 0,00520001 BTC pour 296,20 € (290,45 € plus 5,75 € de frais, soit 2 %), BTC à 55 855,66 €, saisi en achat et en apport. Le BTC a perdu 21 % depuis le DCA du 01/11 (70 355,57 €) et le mode intelligent a acheté 46 € au-dessus des 250 € prévus. Solde Bitstack 0,00520001 BTC. Novembre côté Bitstack est complet en base (DCA du 01/11, transfert du 03/11 vers le cold wallet) : plus besoin de l'export. Reste pour clore novembre : Trade Republic après le 11/11, relevé du PEA Bourso.
