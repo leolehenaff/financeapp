@@ -10,9 +10,23 @@ Source : « Plan financier familial » de juillet 2026, actualisé le 12 octobre
 | Revenus Julie (5 944 CHF nets, moins LAMal 200 CHF, converti, moins mutuelle FR 130 €) | 5 950 |
 | Total revenus | 10 450 |
 | Coût de vie récurrent | 3 956 |
-| dont incompressible (crédit 1 974, énergie, assurances, abonnements) | 2 356 |
-| dont vie courante | 1 260 |
-| dont loisirs | 340 |
+
+Détail du coût de vie, repris du plan de juillet 2026 (`docs/plan-financier-juillet-2026.pdf`, relevés d'avril à juin 2026, achats ponctuels retirés) :
+
+| Niveau | Poche | Contenu | €/mois |
+|---|---|---|---|
+| Incompressible | Crédit immobilier | mensualité | 1 974 |
+| | Énergie, eau, internet | Engie, eau, Freebox, Orange | 189 |
+| | Assurances | habitation, moto, prêt, auto lissée, frais bancaires | 163 |
+| | Abonnements | Spliiit, Apple | 30 |
+| Vie courante | Alimentation | courses et restos de nécessité | 560 |
+| | Transports | carburant et péages perso (trajets pro sur la carte Moriah) | 325 |
+| | Santé courante | soins récurrents | 175 |
+| | Soins, maison, animaux | coiffeur, entretien, chats | 200 |
+| Loisirs | Loisirs | sorties et restos plaisir | 340 |
+| | **Total** | | **3 956** |
+
+Le surplus après coût de vie se répartit selon la règle du plan de juillet : **65 % investissement, 20 % loisirs extra, 15 % imprévus**. Les loisirs extra et les imprévus évitent de puiser dans l'épargne. Les gros achats (mariage, vacances, cadeaux, équipement bébé) vont sur les imprévus, jamais sur l'investissement. Les achats plaisir hors quotidien (vêtements, soins esthétiques) vont sur les loisirs extra.
 
 ## Crédit immobilier
 
@@ -31,20 +45,21 @@ Le crédit n'est pas dans la base : le cockpit suit le patrimoine financier brut
 
 ## Phases
 
-| Phase | Période | Charges bébé | Surplus | Investi (65 %) |
-|---|---|---|---|---|
-| 1 | oct. à déc. 2026 | 0 | 6 494 | 4 220 |
-| 1 bis | janv. à mars 2027 (naissance 1er janv. : +475 € d'allocs GE et barème C1N) | 250 (courant, crèche pas encore) | 6 719 | 4 370 |
-| 2 | dès avril 2027 (crèche) | 1 230 | 5 739 | 3 730 |
+| Phase | Période | Charges bébé | Surplus | Investi (65 %) | Loisirs extra (20 %) | Imprévus (15 %) |
+|---|---|---|---|---|---|---|
+| 1 | oct. à déc. 2026 | 0 | 6 494 | 4 220 | 1 299 | 974 |
+| 1 bis | janv. à mars 2027 (naissance 1er janv. : +475 € d'allocs GE et barème C1N) | 250 (courant, crèche pas encore) | 6 719 | 4 370 | 1 344 | 1 008 |
+| 2 | dès avril 2027 (crèche) | 1 230 | 5 739 | 3 730 | 1 148 | 861 |
 
 Décision du 12/10/2026 : 3 700 € investis par mois dès octobre, soit exactement les 65 % de phase 2. Le delta (520 puis 670 €/mois) et l'enveloppe imprévus (722 €/mois) s'accumulent sur le compte courant pour le mariage et le bébé, plus l'allocation de naissance genevoise (≈ 2 100 €), soit ≈ 12 k€ en juillet 2027. Mise à jour 12/10 après fiche de paie : net Julie 5 950 €, bébé prévu le 1er janvier 2027, allocations GE ≈ 311 CHF/mois et barème C1N ≈ 140 CHF/mois dès janvier (≈ 475 €).
+
+Correction du 25/11/2026 : les 722 € d'imprévus venaient de la phase 2 du plan de juillet (calculée sur 10 000 € de revenus), et l'enveloppe loisirs extra avait été oubliée. Aux revenus actuels, les enveloppes hors investissement sont celles du tableau ci-dessus. En phase 1, l'argent non investi se répartit ainsi : loisirs extra 1 299 €, imprévus 974 € et delta 521 €. Les imprévus et le delta alimentent la cagnotte mariage et bébé, les loisirs extra non dépensés s'y ajoutent.
 
 ## Flux mensuels d'investissement : 3 700 €, à parts égales
 
 | Qui | Poche | Montant | Instrument |
 |---|---|---|---|
-| Léo | Stock | 1 350 | PEA : S&P 500 (ESE) 800, STOXX 600 (ETZ) 300, EM Asia (PAEJ) 250 |
-| Léo | Start-up | 250 | un ticket de 1 000 € tous les 4 mois |
+| Léo | Stock | 1 600 | PEA (Bourso, ETF Amundi à 0 € à l'achat) : S&P 500 (PSP5), MSCI Europe (PCEU), MSCI EM Asia (PAASI), au prorata des écarts géo hors France. Inclut depuis le 24/11/2026 les 250 € de l'ex-poche Start-up (tickets en pause, adhésion Blast non renouvelée) |
 | Léo | BTC | 250 | Bitstack |
 | Julie | Stock | 1 850 | MSCI World sur son PEA Trade Republic (ouvert 2025, horloge 5 ans lancée). Swissquote écarté le 13/10/2026 |
 

@@ -1,6 +1,6 @@
 ---
 name: mois
-description: Clôture mensuelle du patrimoine, à lancer le 1er du mois. Vérifie les apports du mois passé contre le plan, calcule la répartition PEA du mois sur l'écart aux cibles, pose les actions datées du mois (versements, ticket start-up, cold wallet, relevés), écrit le journal. Pas de recherche sur les titres vifs : c'est /trimestre.
+description: Clôture mensuelle du patrimoine, à lancer le 1er du mois. Vérifie les apports du mois passé contre le plan, calcule la répartition PEA du mois sur l'écart aux cibles, pose les actions datées du mois (versements, cold wallet, relevés), écrit le journal. Pas de recherche sur les titres vifs : c'est /trimestre.
 ---
 
 # /mois
@@ -24,11 +24,10 @@ Puis `docs/actions.md` (points ouverts, mise en place des flux). Si `docs/releve
 
 Règles fixes (`docs/plan-financier.md`, `docs/strategie.md`) :
 
-- Léo 1 850 € = 1 350 PEA + 250 Bitstack (DCA automatique) + 250 lissés pour le ticket start-up.
-- PEA Léo : 1 350 € au prorata des gaps géo positifs hors France, arrondis à 50 € (le script le fait). Jamais un euro vers FR, jamais une nouvelle ligne de titre vif.
+- Léo 1 850 € = 1 600 PEA + 250 Bitstack (DCA automatique). Tickets start-up en pause depuis le 24/11/2026 (adhésion Blast non renouvelée).
+- PEA Léo : 1 600 € au prorata des gaps géo positifs hors France, arrondis à 50 € (le script le fait). Jamais un euro vers FR, jamais une nouvelle ligne de titre vif.
 - Julie 1 850 € : MSCI World (CW8) sur PEA Trade Republic, le reliquat (moins d'une part CW8) en S&P 500 (ESE).
 - Si l'action « recharge Livrets » est active (après le mariage, 500 € chacun pendant 6 à 8 mois) : retirer 500 € du flux Stock de chacun vers les Livrets A, jusqu'à 25 k€ cumulés.
-- Ticket start-up 1 000 € : dû si le dernier date de 4 mois ou plus.
 - Transfert Bitstack vers cold wallet : dû si le dernier date de 6 mois ou plus.
 - Une action datée du mois existe déjà en base (créée à la main ou par un mois précédent) : ne pas la dupliquer.
 
@@ -39,7 +38,7 @@ Section `Versements`, échéance le 1er du mois en cours (le 15 pour les relevé
 ```bash
 set -a && source .env.local && set +a && npx tsx -e 'import { db } from "./lib/db"; (async () => {
 await db.batch([
-  { sql: "INSERT INTO actions (section, title, due_date) VALUES (?, ?, ?)", args: ["Versements", "Léo : PEA 1 350 € = ESE 650, ETZ 400, PAEJ 300", "2026-11-01"] },
+  { sql: "INSERT INTO actions (section, title, due_date) VALUES (?, ?, ?)", args: ["Versements", "Léo : PEA 1 600 € = PSP5 800, PCEU 400, PAASI 400", "2026-11-01"] },
   { sql: "INSERT INTO actions (section, title, due_date) VALUES (?, ?, ?)", args: ["Versements", "Julie : 1 850 € MSCI World (CW8), reliquat en ESE", "2026-11-01"] },
 ]); })();'
 ```
@@ -52,7 +51,7 @@ Puis une entrée datée dans `docs/journal.md` : apports constatés, répartitio
 
 ## 5. Rendre compte
 
-Première ligne : ce que Léo doit faire ce mois (virements et ordres, montants). Puis les écarts du mois passé. Puis, si le mois précédent n'est pas saisi, une section « Exports à déposer dans `docs/releves/<mois précédent>/` » : les exports mensuels de la checklist « Clôture mensuelle » de `docs/revues.md`, plus les exports conditionnels pour les comptes touchés par une action du mois précédent (ticket start-up : Blast Club, recharge Livrets : Livret A, transfert cold wallet : capture Ledger). Mois déjà saisi : pas de section. Terminer par une seule prochaine action, qui est « déposer les exports puis dire saisis <mois> » si la section existe.
+Première ligne : ce que Léo doit faire ce mois (virements et ordres, montants). Puis les écarts du mois passé. Puis, si le mois précédent n'est pas saisi, une section « Exports à déposer dans `docs/releves/<mois précédent>/` » : les exports mensuels de la checklist « Clôture mensuelle » de `docs/revues.md`, plus les exports conditionnels pour les comptes touchés par une action du mois précédent (recharge Livrets : Livret A, transfert cold wallet : capture Ledger). Mois déjà saisi : pas de section. Terminer par une seule prochaine action, qui est « déposer les exports puis dire saisis <mois> » si la section existe.
 
 ## 6. Envoyer le récap
 

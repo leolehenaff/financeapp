@@ -28,11 +28,11 @@ for (const f of await getMonthProgress(prev)) console.log(`${f.owner.padEnd(6)} 
 console.log(`Mois en cours (${ym}) :`);
 for (const f of await getMonthProgress(ym)) console.log(`${f.owner.padEnd(6)} plan ${f.planned} €  versé ${r(f.done)} €`);
 
-// Répartition PEA Léo : 1 350 € répartis au prorata des gaps géo positifs hors France, arrondis à 50 €.
-const pea = PLAN.monthly["Léo"] - 250 - 250;
+// Répartition PEA Léo : 1 600 € répartis au prorata des gaps géo positifs hors France, arrondis à 50 €.
+const pea = PLAN.monthly["Léo"] - 250; // moins le DCA Bitstack
 const open = alloc.geo.filter((g) => g.key !== "FR" && g.gap > 0);
 const sum = open.reduce((s, g) => s + g.gap, 0);
-const etf: Record<string, string> = { US: "S&P 500 (ESE)", EU: "STOXX 600 (ETZ)", OTHER: "EM Asia (PAEJ)" };
+const etf: Record<string, string> = { US: "S&P 500 (PSP5)", EU: "MSCI Europe (PCEU)", OTHER: "EM Asia (PAASI)" };
 console.log(`\n## Répartition PEA Léo proposée (${pea} € au prorata des gaps géo hors FR)`);
 let left = pea;
 open.forEach((g, i) => {
@@ -44,7 +44,6 @@ console.log(`Julie : ${PLAN.monthly["Julie"]} € MSCI World (CW8) sur PEA Trade
 
 console.log("\n## Échéances récurrentes");
 const last = async (sql: string) => String((await db.execute(sql)).rows[0]?.d ?? "jamais");
-console.log(`Dernier ticket start-up : ${await last("SELECT MAX(t.date) d FROM transactions t JOIN instruments i ON i.id = t.instrument_id WHERE i.kind = 'Start-up' AND t.type = 'buy' AND t.amount > 0")} (cadence 4 mois)`);
 console.log(`Dernier transfert cold wallet : ${await last("SELECT MAX(t.date) d FROM transactions t JOIN accounts a ON a.id = t.account_id WHERE a.name = 'Cold wallet' AND t.type = 'buy'")} (cadence 6 mois)`);
 console.log(`Dernier achat Bitstack : ${await last("SELECT MAX(t.date) d FROM transactions t JOIN accounts a ON a.id = t.account_id WHERE a.name = 'Bitstack' AND t.type = 'buy'")}`);
 
