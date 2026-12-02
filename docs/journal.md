@@ -1,5 +1,9 @@
 # Journal des décisions
 
+## 2 décembre 2026 : transfert du PEA finalisé par Bourso
+
+Léo reçoit un mail de BoursoBank annonçant que le transfert du PEA est finalisé : le dossier est clôturé, ce qui était la cause probable du refus des ordres du 01/12. L'action #27 (demander l'activation) est close sans démarche. À vérifier en passant le premier ordre : si un ordre est encore refusé, contacter Bourso. Débloquées : #3 (ventes), #18 (412,33 € d'espèces), #21 et #25 (3 200 € de versements, sur deux jours), #20 (5 300 € d'EURX Nexo). Le délai de 3 mois de la #24 (remboursement des frais de transfert) court jusqu'au 02/03/2027 au plus tôt.
+
 ## 1er décembre 2026 : transfert du PEA terminé, espèces arrivées chez Bourso
 
 Léo confirme ce matin l'arrivée des espèces du PEA chez Bourso, dernière étape du transfert depuis Banque Populaire (mandat du 23/10, titres arrivés le 26/11). Montant attendu : 412,33 €, à confirmer sur l'app. Un ordre de vente passé après l'arrivée des espèces est pourtant refusé (« le statut du compte ne permet pas de transactions ») : le compte n'est pas encore activé côté Bourso, cause non confirmée (dossier de transfert pas encore clôturé, ou fiche de caractéristiques du plan attendue de BP). L'action #19 est close, remplacée par #27 : demander l'activation à Bourso. Seront débloquées à l'activation : #3 (ventes FDJ, Accor, Veolia, Engie, verdict du jour : vendre les quatre, cours au haut de la fourchette sur 12 mois sauf Accor, neutre), #18 (espèces), #21 et #25 (versements de novembre et décembre, 3 200 € sur deux jours), #20 (5 300 € d'EURX Nexo vers le S&P 500), et le délai de 3 mois de la #24 (frais de transfert) court à partir d'aujourd'hui.
