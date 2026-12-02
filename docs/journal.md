@@ -4,7 +4,7 @@
 
 Léo reçoit un mail de BoursoBank annonçant que le transfert du PEA est finalisé : le dossier est clôturé, ce qui était la cause probable du refus des ordres du 01/12. L'action #27 (demander l'activation) est close sans démarche. À vérifier en passant le premier ordre : si un ordre est encore refusé, contacter Bourso. Débloquées : #3 (ventes), #18 (412,33 € d'espèces), #21 et #25 (3 200 € de versements, sur deux jours), #20 (5 300 € d'EURX Nexo). Le délai de 3 mois de la #24 (remboursement des frais de transfert) court jusqu'au 02/03/2027 au plus tôt.
 
-Ventes de la #3 le même jour : Accor (42 à 49,36 €, 2 062,75 € net de 0,5 % de frais) et Veolia (46 à 35,76 €, 1 636,74 € net). Gains dividendes compris : Accor +85 € (TRI 5,6 %/an sur 9 mois), Veolia +569 € sur toute la ligne (TRI 29,3 %/an sur 14 mois). Produits versés aux espèces du PEA, 4 111,82 € au total. Léo décide de garder FDJ pour l'instant (328 titres) : la ligne sort de la #3, à revoir à la revue trimestrielle de janvier. Restent dans la #3 : Engie et Europe Defense.
+Ventes de la #3 le même jour : Accor (42 à 49,36 €, 2 062,75 € net de 0,5 % de frais) et Veolia (46 à 35,76 €, 1 636,74 € net). Gains dividendes compris : Accor +85 € (TRI 5,6 %/an sur 9 mois), Veolia +569 € sur toute la ligne (TRI 29,3 %/an sur 14 mois). Produits versés aux espèces du PEA, 4 111,82 € au total. Léo décide de garder FDJ pour l'instant (328 titres) : la ligne sort de la #3, à revoir à la revue trimestrielle de janvier. Engie vendu ensuite (68 à 25,77 €, 1 743,60 € net) : +470 € sur ces titres, +1 109 € sur toute la ligne dividendes compris. Espèces du PEA : 5 855,42 €. Reste dans la #3 : Europe Defense, à valider.
 
 ## 1er décembre 2026 : transfert du PEA terminé, espèces arrivées chez Bourso
 
