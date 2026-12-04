@@ -1,0 +1,6 @@
+"datetime","date","account_type","category","type","asset_class","name","symbol","shares","price","amount","fee","tax","currency","original_amount","original_currency","fx_rate","description","transaction_id","counterparty_name","counterparty_iban","payment_reference","mcc_code"
+"2026-12-03T13:41:12.497943Z","2026-12-03","DEFAULT","CASH","TRANSFER_INBOUND","","MLLE VIOLLET JULIE","","","","1850.000000","","","EUR","","","","Incoming transfer from MLLE VIOLLET JULIE (FR7640618803740004087709201)","01a23c23-3eb1-7b55-a87a-2645f614f536","MLLE VIOLLET JULIE","FR7640618803740004087709201","",""
+"2026-12-04T08:58:57.776693Z","2026-12-04","DEFAULT","CASH","TRANSFER_OUT","","","","","","-1413.160000","","","EUR","","","","Versement PEA","01a24047-3370-7ba2-b74e-71c2b35b8e47","","","",""
+"2026-12-04T08:59:23.129293Z","2026-12-04","PEA","CASH","TRANSFER_IN","","","","","","448.850000","","","EUR","","","","Versement PEA","01a24047-9679-74a2-b268-3b56f93dea58","","","",""
+"2026-12-04T08:59:23.098923Z","2026-12-04","DEFAULT","CASH","TRANSFER_OUT","","","","","","-448.850000","","","EUR","","","","Versement PEA","01a24047-965a-7f6d-8da5-d2ff9f485745","","","",""
+"2026-12-04T08:58:57.779572Z","2026-12-04","PEA","CASH","TRANSFER_IN","","","","","","1413.160000","","","EUR","","","","Versement PEA","01a24047-3373-7adc-b84e-a72922fff6ba","","","",""
